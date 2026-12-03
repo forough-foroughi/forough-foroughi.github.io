@@ -17,7 +17,7 @@ A static HTML/CSS/JavaScript portfolio prepared for GitHub Pages.
 
 ## Personalize before sharing
 - Replace the sample biography and project descriptions in `index.html`.
-- Replace `YOUR-EMAIL@example.com` with the email address you want public.
+- Replace `foroughi.foorugh@gmail.com` with the email address you want public.
 - Replace the sample SVG artwork in `assets/images/` with your own images. Either keep the same filenames or update the image paths in `index.html`.
 - Add only projects and achievements you can accurately describe.
 - Add your own LinkedIn URL.
